@@ -1,0 +1,23 @@
+# Core ML/Data
+numpy
+pandas
+scikit-learn
+
+# NLP
+spacy==3.7.2
+
+# Embeddings + Vector Database
+faiss-cpu
+sentence-transformers
+
+# RAG + LLM integration
+openai
+langchain
+
+# API + Utils
+fastapi
+uvicorn
+python-dotenv
+
+streamlit
+
